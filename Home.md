@@ -1,5 +1,5 @@
 # OpenOOD Bulletin Board
-[OpenOOD](https://github.com/Jingkang50/OpenOOD) is an open-source repository to benchmark representative methods under [the unified generalized OOD detection framework](https://github.com/Jingkang50/OODSurvey).
+[OpenOOD](https://github.com/Jingkang50/OpenOOD) is an open-source repository to benchmark representative methods under [our unified generalized OOD detection framework](https://github.com/Jingkang50/OODSurvey).
 
 This wiki contains useful information for all of our users and developers, including method discussion, project timetable, coding instructions and tips, etc.
 
