@@ -3,7 +3,6 @@
 
 # 1. How to build a pipeline
 @pengyun
-# How TO Make A Pipeline
 
 ## **`init`**:
 
