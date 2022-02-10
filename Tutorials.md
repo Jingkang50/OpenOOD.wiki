@@ -4,16 +4,14 @@
 # 1. How to build a pipeline
 @pengyun
 
-## **`init`**:
+**`init`:**
 
-- self.config:
-    
-    get the overall config from called function
+- `self.config`: get the overall config from called function
     
 
-## `run`:
+**`run`:**
 
-- logger
+- `logger`: no need for changes, if you want to add some new functions to the logger please raise an issue
     
     ```python
     from openood.utils import setup_logger
@@ -22,9 +20,7 @@
     setup_logger(self.config)
     ```
     
-    no need for changes, if you want add some new functions to the logger please raise an issue
-    
-- preprocessor
+- `preprocessor`: config file in `configs/preprocessors`, add new preprocessor in `openood/preprocesors`, if you don’t need a preprocessor then assigend with a base preprocessor in config file 
     
     ```python
     from openood.preprocessors import get_preprocessor
@@ -32,12 +28,6 @@
     # get preprocessor
     preprocessor = get_preprocessor(self.config)
     ```
-    
-    config file in `configs/preprocessors`
-    
-    add new preprocessor in `openood/preprocesors`
-    
-    if you don’t need a preprocessor then assigend with a base preprocessor in config file 
     
 - dataloader
     
