@@ -5,8 +5,6 @@
 @pengyun
 # How TO Make A Pipeline
 
-# Pipeline:
-
 ## **`init`**:
 
 - self.config:
