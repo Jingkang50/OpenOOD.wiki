@@ -40,4 +40,4 @@ During the testing stage, we evaluate the method of anomaly detection by roc_auc
 `kdad_evaluator.py`: evaluator\
 `vggnet.py`: source and clone network\
 `kdad_recorder.py`: recorder\
-`kdad_loss.py`:define loss function
+`kdad_loss.py`: define loss function
