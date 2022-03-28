@@ -1,9 +1,11 @@
-# Anomaly Detection
+# Anomaly Detection (5 methods)
 
-## DeepSVDD [ICML'18]:
+## DeepSVDD (ICML'18)
 
-## KDAD [arXiv'20]: Multiresolution Knowledge Distillation for Anomaly Detection
+## KDAD (arXiv'20)
 <img src="https://github.com/rohban-lab/Knowledge_Distillation_AD/blob/main/Images/vgg_network_last.png" width="800">
+
+**Multiresolution Knowledge Distillation for Anomaly Detection**
 
 **Overview**:\
 train:\
@@ -21,18 +23,23 @@ During the testing stage, we evaluate the method of anomaly detection by roc_auc
 `kdad_losses.py`: define loss function
 
 
-## CutPaste [CVPR'21]
+## CutPaste (CVPR'21)
 
-## PatchCore [arXiv'21]
+## PatchCore (arXiv'21)
 
-## DRAEM [ICCV'21]: A Discriminatively Trained Reconstruction Embedding for Surface Anomaly Detection
+## DRAEM (ICCV'21)
+
+**Title:** A Discriminatively Trained Reconstruction Embedding for Surface Anomaly Detection
+
 [![paper](https://img.shields.io/badge/Paper-arxiv-b31b1b)](https://arxiv.org/abs/2108.07610)
 &nbsp;
 [![code](https://img.shields.io/badge/Code-github-52b788)](https://github.com/vitjanz/draem)
 
 <img src="https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbdZZO6%2FbtrkpOHEKI1%2Fg2gDGQvnKAHVsHZfIgA4Y0%2Fimg.png" width="800">
 
+
 ### Method Description
+
 - **Overview:** Dream means discriminatively trained reconstruction anomaly embadding model.
 
 - **Model Architecture:** Dream is composed from a reconstructive and a discriminative sub-networks. 
@@ -70,3 +77,29 @@ sh code
 | leather 	|     _**97.9** / 98.6_    	|   _**70.2** / 75.3_  	|
 
 ***
+
+# Open Set Recognition (6 methods)
+## OpenMax (CVPR'16)
+(https://github.com/13952522076/Open-Set-Recognition)
+
+## G-OpenMax (BMVC'17)
+(https://github.com/lwneal/counterfactual-open-set/blob/master/generativeopenset/gen_openmax.py)
+
+## CROSR (CVPR'19)
+(https://nae-lab.org/~rei/research/crosr/)
+
+## ARPL (TPAMI'21)
+(https://github.com/iCGY96/ARPL)
+
+## MOS (CVPR'21)
+(https://github.com/deeplearning-wisc/large_scale_ood)
+
+## OpenGAN (ICCV'21)
+(https://github.com/aimerykong/OpenGAN/tree/main/utils)
+
+
+
+***
+# Out-of-Distribution Detection (12 methods)
+
+
