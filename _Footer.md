@@ -1,1 +1,1 @@
-Target to ACMMM-2022. Deadline: May 15, 2022.
+Target to ACMMM-2022 Open-Source Software Track. Deadline: May 15, 2022.
