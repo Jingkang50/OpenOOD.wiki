@@ -74,9 +74,6 @@ sh code
 ## OpenMax (CVPR'16)
 (https://github.com/13952522076/Open-Set-Recognition)
 
-## G-OpenMax (BMVC'17)
-(https://github.com/lwneal/counterfactual-open-set/blob/master/generativeopenset/gen_openmax.py)
-
 ## CROSR (CVPR'19)
 (https://nae-lab.org/~rei/research/crosr/)
 

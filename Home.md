@@ -1,9 +1,9 @@
-# OpenOOD Bulletin Board
+# OpenOOD Overview
 [OpenOOD](https://github.com/Jingkang50/OpenOOD) is an open-source repository to provide a unified benchmark to fairly compare representative methods from anomaly detection, novelty detection, open set recognition, and out-of-distribution detection.
 
 This wiki contains useful information for all of our users and developers, including method explanation, project timetable, coding instructions and tips, etc.
 
-## Important Dates (Singapore Standard Time)
+# Important Dates
 
 - **Official Starting Date:** Dec 1, 2021
 
