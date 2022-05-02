@@ -18,7 +18,6 @@ Our codebase accesses the datasets from `./data/` by default.
 ├── ...
 ├── data
 │   ├── images
-│   ├── covid_images
 │   └── imglist
 ├── openood
 ├── scripts
@@ -26,8 +25,21 @@ Our codebase accesses the datasets from `./data/` by default.
 ├── ...
 ```
 
-To load the datasets, we use `ImgList`, which records the path and label of every image into a txt file, so that dataloader can get access to the images accordingly.
+We use `ImgList` to localize datasets, which record the path and label of every image into a txt file, so that dataloader can get access to the images accordingly.
 
+For example, in `./data/imglist/digits/train_mnist.txt`, the text file looks like
+```
+mnist/train/1_45221.jpg 1
+mnist/train/3_5770.jpg 3
+mnist/train/2_1264.jpg 2
+mnist/train/3_55893.jpg 3
+mnist/train/8_18439.jpg 8
+...
+```
+Every line is in the form of `image_path` and `label`. 
+Notice that `image_path` is a relative path with the default root of `./data/images/`.
+
+Users can add custom datasets by preparing their data directories and generating their own imglists accordingly.
 
 ## 3. Train MNIST
 
@@ -56,7 +68,17 @@ configs/pipelines/train/baseline.yml \
 --num_workers 8
 ```
 
-If you are not a Slurm user, you can simply remove content from `srun` and `python`.
+If you are not a Slurm user, you can simply remove content from `srun` and `python` into the following script.
+```bash
+PYTHONPATH='.':$PYTHONPATH \
+python main.py \
+--config configs/datasets/digits/mnist.yml \
+configs/networks/lenet.yml \
+configs/pipelines/train/baseline.yml \
+--optimizer.num_epochs 100 \
+--num_workers 8
+```
+
 Our code will save the trained model in a new dir `./results` by default.
 
 You can try to understand our code and pipeline from `main.py`. 
