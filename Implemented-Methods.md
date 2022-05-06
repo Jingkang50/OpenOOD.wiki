@@ -50,6 +50,12 @@ During this stage, we evaluate our method with metric auroc.
 In the original code of dsvdd, the train dataset is normalized with special means and stds. For example, when normal dataset is cifar10-3, normalization dict:  [-31.7975, -31.7975, -31.7975], [42.8907, 42.8907, 42.8907]. Furthermore, a global_contrast_normalization method is used in the transform. So the ideal result is displayed below.
 
 
+| Normal class   | 3     | 3     |
+|----------------|-------|-------|
+| Method         | DCAE  | DSVDD |
+| Expected AUROC | 58.40 | 59.10 |
+| AUROC          | 63.43 | 60.44 |
+
 
 ---
 ## KDAD (arXiv'20)
