@@ -72,10 +72,10 @@ In the original code of dsvdd, the train dataset is normalized with special mean
 [![code](https://img.shields.io/badge/Code-github-52b788)](https://github.com/vitjanz/draem)
 &nbsp;&nbsp;&nbsp;
 
-**Overview**:\
-train:\
- During the training stage, we introduce two vgg networks, one of which called source network is pretrained. For each training epoch, when id data is input, the differences in special layers between clone nwtwork and source network are obtained and loss is computed. By SGD, the clone network is optimised.\
-test:\
+**Overview**:
+> - **train:**
+ During the training stage, we introduce two vgg networks, one of which called source network is pretrained. For each training epoch, when id data is input, the differences in special layers between clone nwtwork and source network are obtained and loss is computed. By SGD, the clone network is optimised.
+> - **test:**
 During the testing stage, we evaluate the method of anomaly detection by roc_auc.
 
 **Keypoints**:
@@ -86,6 +86,11 @@ During the testing stage, we evaluate the method of anomaly detection by roc_auc
 > - `vggnet.py:` source and clone network
 > - `kdad_recorder.py:` recorder
 > - `kdad_losses.py:` define loss function
+
+**Script**
+> - `kdad_train:` sh scripts/a_anomaly/1_kdad_train.sh
+> - `kdad_detection_test:` sh scripts/a_anomaly/1_kdad_test_det.sh
+
 
 ---
 ## CutPaste (CVPR'21)
