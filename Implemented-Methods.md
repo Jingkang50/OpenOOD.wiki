@@ -91,6 +91,11 @@ During the testing stage, we evaluate the method of anomaly detection by roc_auc
 > - `kdad_train:` sh scripts/a_anomaly/1_kdad_train.sh
 > - `kdad_detection_test:` sh scripts/a_anomaly/1_kdad_test_det.sh
 
+**Result**
+| Normal class   | 3     | 
+|----------------|-------|
+| Expected AUROC | 77.02 | 
+| AUROC          | 86.08 | 
 
 ---
 ## CutPaste (CVPR'21)
