@@ -26,23 +26,29 @@ We also note our supported methodolgies with the following tags if they have spe
 
 
 **Method Description**
-pretrain:\
+> - **Pretrain:**
 During this stage, we pretrain a deep convolutional autoencoders (dcae) for anomaly detection.
-train:\
+> - **Train:**
 During this stage, firstly we load the pretrained dcae into the net, then we proceed to train the model.
 The output includes net and two hyperparameters C and R which represent center and radius of the hypersphere.
-Test:\
+> - **Test:**
 During this stage, we evaluate our method with metric auroc.
+
 **OpenOOD Implementation**
 > - `train_ad_pipeline.py:` Pretrain the dcae
 > - `train_dsvdd_pipeline.py:`Train our model and finally test our model
 > - `dsvdd_net.py:` Define dcae net and dsvdd net
 > - `dsvdd_trainer.py:` Trainer of dcae and dsvdd
 > - `dsvdd_evaluator.py:` Evaluator of dcae and dsvdd
+
 **Script**
 > - `pretrain dcase:`sh scripts/a_anomaly/0_dsvdd_pretrain.sh
 > - `train dsvdd:`sh scripts/a_anomaly/0_dsvdd_train.sh
+
 **Result**
+> - **Note:**
+In the original code of dsvdd, the train dataset is normalized with special means and stds. For example, when normal dataset is cifar10-3, normalization dict:  [-31.7975, -31.7975, -31.7975], [42.8907, 42.8907, 42.8907]. Furthermore, a global_contrast_normalization method is used in the transform. So the ideal result is displayed below.
+
 
 
 ---
