@@ -26,7 +26,7 @@
 
 * **A unified, easy-to-use evaluator**
     * We introduced a new evaluator with which you can get OOD detection results as long as you 1) provide a pre-trained base classifier, 2) specify the ID dataset the classifier is trained upon, and 3) specify or provide a desired postprocessor (e.g., MSP). The evaluator encodes pre-defined OOD data splits to ensure fair and consistent evaluation. It also handles full-spectrum detection.
-    * Check out this [tutorial](../blob/main/example_eval_imagenet.ipynb)! 
+    * Check out this [tutorial](../blob/main/example_imagenet_eval.ipynb)! 
 
 * **Reconfigure data splits**
     * **Validation OOD splits.** In v1 the OOD validation samples leaked information about OOD test samples. For example, the val OOD split for CIFAR-10 contained samples from all 100 categories of CIFAR-100. What is more realistic is that the val OOD categories do not overlap with the test OOD distributions. To this end, we randomly selected 20 categories from Tiny ImageNet (TIN) test OOD split to serve as the new val OOD split for CIFAR-10/100. The picked 20 categories are removed from the original TIN test OOD split.
