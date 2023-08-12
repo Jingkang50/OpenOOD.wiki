@@ -127,7 +127,15 @@ The methods that are available in OpenOOD v1.5 have the `Alias` and `Group` attr
 | ImageNet-1K | SSB-hard, NINCO | iNaturalist, Textures, OpenImage-O | ImageNet-C, ImageNet-R, ImageNet-V2 | N/A |
 
 ## Breakdown
-CIFAR-10, CIFAR-100, Tiny ImageNet-200, MNIST, SVHN, Places365 are commonly-used datasets. We describe and provide links (of their origin) for other datasets.
+CIFAR-10, CIFAR-100, Tiny ImageNet-200, MNIST, SVHN, Places365, and iNaturalist are commonly-used datasets. Here we describe the other less common ones.
 
-- Tiny ImageNet-597: This is the dataset we use as outliers for CIFAR experiments. Basically we filter out many categories from ImageNet-1K to avoid overlap with test OOD data, resulting in 597 categories left. Then we apply the same processing as `ImageNet -> Tiny ImageNet` to create this Tiny ImageNet-597. Please see our [paper](https://arxiv.org/abs/2306.09301) or [this post](https://github.com/Jingkang50/OpenOOD/wiki/OpenOOD-v1.5-change-log) for details. 
-- 
+- **Tiny ImageNet-597**: This is the dataset we use as outliers for CIFAR experiments. Basically we filter out many categories from ImageNet-1K to avoid overlap with test OOD data, resulting in 597 categories left. Then we apply the same processing as `ImageNet -> Tiny ImageNet` to create this Tiny ImageNet-597. Please see our [paper](https://arxiv.org/abs/2306.09301) or [this post](https://github.com/Jingkang50/OpenOOD/wiki/OpenOOD-v1.5-change-log) for details. 
+- **[Textures](https://www.robots.ox.ac.uk/~vgg/data/dtd/)**: Also known as Describable Textures Dataset (DTD).
+- **[ImageNet-C](https://github.com/hendrycks/robustness/tree/master/ImageNet-C)**: A variant of ImageNet with with common corruptions applied (e.g., motion blurring).
+- **[ImageNet-R](https://github.com/hendrycks/imagenet-r/tree/master)**: A variant of ImageNet that has styles different than natural images (e.g., art paintings). It includes 200 categories of ImageNet.
+- **[ImageNet-V2](https://github.com/modestyachts/ImageNetV2)**: A variant of ImageNet that has resampling shift.
+- **ImageNet-200**: The 200-class subset of ImageNet-1K. The categories are the same as those in ImageNet-R.
+- **ImageNet-200-C/R/V2**: The corresponding 200-class version of ImageNet-C/R/V2.
+- **ImageNet-800**: The 800-class subset of ImageNet-1K that is disjoint with ImageNet-200. We use it as the outlier dataset for ImageNet-200 experiments.
+- **[SSB-hard](https://openreview.net/forum?id=5hLP5JY9S2d)**: The hard split from SSB, which is curated by selecting "hard" categories from ImageNet-21K based on WordNet hierarchy.
+- **[NINCO](https://arxiv.org/abs/2306.00826)**: A recent OOD dataset that is manually inspected to be strictly OOD w.r.t. ImageNet-1K.
