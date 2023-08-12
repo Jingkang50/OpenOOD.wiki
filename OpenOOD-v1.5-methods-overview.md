@@ -24,18 +24,18 @@
 | 2019 | CVPR | [Deep Transfer Learning for Multiple Class Novelty Detection](https://openaccess.thecvf.com/content_CVPR_2019/html/Perera_Deep_Transfer_Learning_for_Multiple_Class_Novelty_Detection_CVPR_2019_paper.html) |  | |
 | 2019 | ICML | [Using Pre-Training Can Improve Model Robustness and Uncertainty](https://proceedings.mlr.press/v97/hendrycks19a.html) |  | |
 | 2019 | ICCV | [Unsupervised Out-of-Distribution Detection by Maximum Classifier Discrepancy](https://openaccess.thecvf.com/content_ICCV_2019/html/Yu_Unsupervised_Out-of-Distribution_Detection_by_Maximum_Classifier_Discrepancy_ICCV_2019_paper.html) | MCD | training (w/ outliers) |
+| 2019 | NeurIPS | [Using Self-Supervised Learning Can Improve Model Robustness and Uncertainty](https://papers.nips.cc/paper/2019/hash/a2b15837edac15df90721968986f7f8e-Abstract.html) | RotPred | training |
 | 2019 | NeurIPS | [Likelihood Ratios for Out-of-Distribution Detection](https://papers.nips.cc/paper/2019/hash/1e79596878b2320cac26dd792a6c51c9-Abstract.html) |  | |
 | 2019 | NeurIPS | [A Simple Baseline for Bayesian Uncertainty in Deep Learning](https://papers.nips.cc/paper/2019/hash/118921efba23fc329e6560b27861f0c2-Abstract.html) |  | |
 | 2019 | NeurIPS | [On Mixup Training: Improved Calibration and Predictive Uncertainty for Deep Neural Networks](https://papers.nips.cc/paper/2019/hash/36ad8b5f42db492827016448975cc22d-Abstract.html) | | |
-| 2019 | NeurIPS | [Using Self-Supervised Learning Can Improve Model Robustness and Uncertainty](https://papers.nips.cc/paper/2019/hash/a2b15837edac15df90721968986f7f8e-Abstract.html) | RotPred | training |
 | 2020 | ICLR | [Input Complexity and Out-of-distribution Detection with Likelihood-based Generative Models](https://openreview.net/forum?id=SyxIWpVYvr) |  | |
 | 2020 | ICLR | [RaPP: Novelty Detection with Reconstruction along Projection Pathway](https://openreview.net/forum?id=HkgeGeBYDB) |  | |
 | 2020 | ICLR | [Robust anomaly detection and backdoor attack detection via differential privacy](https://openreview.net/forum?id=SJx0q1rtvS) |  | |
 | 2020 | ICLR | [Novelty Detection Via Blurring](https://openreview.net/forum?id=ByeNra4FDB) |  |  |
 | 2020 | ICLR | [AugMix: A Simple Data Processing Method to Improve Robustness and Uncertainty](https://openreview.net/forum?id=S1gmrxHFvB) | AugMix | data augmentation |
+| 2020 | CVPR | [Generalized ODIN: Detecting Out-of-Distribution Image Without Learning From Out-of-Distribution Data](https://openaccess.thecvf.com/content_CVPR_2020/html/Hsu_Generalized_ODIN_Detecting_Out-of-Distribution_Image_Without_Learning_From_Out-of-Distribution_Data_CVPR_2020_paper.html) | G-ODIN | training |
 | 2020 | CVPR | [Conditional Gaussian Distribution Learning for Open Set Recognition](https://openaccess.thecvf.com/content_CVPR_2020/html/Sun_Conditional_Gaussian_Distribution_Learning_for_Open_Set_Recognition_CVPR_2020_paper.html) |  |  |
 | 2020 | CVPR | [Generative-Discriminative Feature Representations for Open-Set Recognition](https://openaccess.thecvf.com/content_CVPR_2020/html/Perera_Generative-Discriminative_Feature_Representations_for_Open-Set_Recognition_CVPR_2020_paper.html) |  |  |
-| 2020 | CVPR | [Generalized ODIN: Detecting Out-of-Distribution Image Without Learning From Out-of-Distribution Data](https://openaccess.thecvf.com/content_CVPR_2020/html/Hsu_Generalized_ODIN_Detecting_Out-of-Distribution_Image_Without_Learning_From_Out-of-Distribution_Data_CVPR_2020_paper.html) | G-ODIN | training |
 | 2020 | CVPR | [Deep Residual Flow for Out of Distribution Detection](https://openaccess.thecvf.com/content_CVPR_2020/html/Zisselman_Deep_Residual_Flow_for_Out_of_Distribution_Detection_CVPR_2020_paper.html) |  |  |
 | 2020 | ICML | [Detecting Out-of-Distribution Examples with Gram Matrices](https://proceedings.mlr.press/v119/sastry20a.html) | Gram | post-hoc |
 | 2020 | ECCV | [Adversarial Robustness on In- and Out-Distribution Improves Explainability](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/5331_ECCV_2020_paper.php) |  |  |
@@ -63,17 +63,17 @@
 | 2021 | CVPR | [Counterfactual Zero-Shot and Open-Set Visual Recognition](https://openaccess.thecvf.com/content/CVPR2021/html/Yue_Counterfactual_Zero-Shot_and_Open-Set_Visual_Recognition_CVPR_2021_paper.html) |  |  |
 | 2021 | CVPR | [Learning Placeholders for Open-Set Recognition](https://openaccess.thecvf.com/content/CVPR2021/html/Zhou_Learning_Placeholders_for_Open-Set_Recognition_CVPR_2021_paper.html) |  |  |
 | 2021 | ICML | [Learning Bounds for Open-Set Learning](https://proceedings.mlr.press/v139/fang21c.html) |  |  |
-| 2021 | ICCV | [Semantically Coherent Out-of-Distribution Detection](https://openaccess.thecvf.com/content/ICCV2021/html/Yang_Semantically_Coherent_Out-of-Distribution_Detection_ICCV_2021_paper.html) | UDG | training (w/ outliers) |
 | 2021 | ICCV | [CODEs: Chamfer Out-of-Distribution Examples Against Overconfidence Issue](https://openaccess.thecvf.com/content/ICCV2021/html/Tang_CODEs_Chamfer_Out-of-Distribution_Examples_Against_Overconfidence_Issue_ICCV_2021_paper.html) |  |  |
 | 2021 | ICCV | [Conditional Variational Capsule Network for Open Set Recognition](https://openaccess.thecvf.com/content/ICCV2021/html/Guo_Conditional_Variational_Capsule_Network_for_Open_Set_Recognition_ICCV_2021_paper.html) |  |  |
 | 2021 | ICCV | [Energy-Based Open-World Uncertainty Modeling for Confidence Calibration](https://openaccess.thecvf.com/content/ICCV2021/html/Wang_Energy-Based_Open-World_Uncertainty_Modeling_for_Confidence_Calibration_ICCV_2021_paper.html) |  |  |
+| 2021 | ICCV | [Semantically Coherent Out-of-Distribution Detection](https://openaccess.thecvf.com/content/ICCV2021/html/Yang_Semantically_Coherent_Out-of-Distribution_Detection_ICCV_2021_paper.html) | UDG | training (w/ outliers) |
 | 2021 | ICCV | [OpenGAN: Open-Set Recognition via Open Data Generation](https://openaccess.thecvf.com/content/ICCV2021/html/Kong_OpenGAN_Open-Set_Recognition_via_Open_Data_Generation_ICCV_2021_paper.html) | OpenGAN | post-hoc |
 | 2021 | ICCV | [The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization](https://openaccess.thecvf.com/content/ICCV2021/html/Hendrycks_The_Many_Faces_of_Robustness_A_Critical_Analysis_of_Out-of-Distribution_ICCV_2021_paper.html) | DeepAugment | data augmentation |
 | 2021 | NeurIPS | [ReAct: Out-of-distribution Detection With Rectified Activations](https://papers.nips.cc/paper/2021/hash/01894d6f048493d2cacde3c579c315a3-Abstract.html) | ReAct | post-hoc |
+| 2021 | NeurIPS | [On the Importance of Gradients for Detecting Distributional Shifts in the Wild](https://papers.nips.cc/paper/2021/hash/063e26c670d07bb7c4d30e6fc69fe056-Abstract.html) | GradNorm | post-hoc |
 | 2021 | NeurIPS | [Single Layer Predictive Normalized Maximum Likelihood for Out-of-Distribution Detection](https://papers.nips.cc/paper/2021/hash/093b60fd0557804c8ba0cbf1453da22f-Abstract.html) |  |  |
 | 2021 | NeurIPS | [Exploring the Limits of Out-of-Distribution Detection](https://papers.nips.cc/paper/2021/hash/3941c4358616274ac2436eacf67fae05-Abstract.html) |  |  |
 | 2021 | NeurIPS | [Locally Most Powerful Bayesian Test for Out-of-Distribution Detection using Deep Generative Models](https://papers.nips.cc/paper/2021/hash/7d3e28d14440d6c07f73b7557e3d9602-Abstract.html) |  |  |
-| 2021 | NeurIPS | [On the Importance of Gradients for Detecting Distributional Shifts in the Wild](https://papers.nips.cc/paper/2021/hash/063e26c670d07bb7c4d30e6fc69fe056-Abstract.html) | GradNorm | post-hoc |
 | 2021 | AAAI | [Open-Set Recognition with Gaussian Mixture Variational Autoencoders](https://arxiv.org/abs/2006.02003) |  |  |
 | 2021 | TPAMI | [Adversarial reciprocal points learning for open set recognition](https://arxiv.org/pdf/2103.00953.pdf) | ARPL | training |
 | 2022 | ICLR | [Open-Set Recognition: A Good Closed-Set Classifier is All You Need](https://openreview.net/forum?id=5hLP5JY9S2d) |  |  |
@@ -81,17 +81,17 @@
 | 2022 | ICLR | [Revisiting flow generative models for Out-of-distribution detection](https://openreview.net/forum?id=6y2KBh-0Fd9) |  |  |
 | 2022 | ICLR | [A Statistical Framework for Efficient Out of Distribution Detection in Deep Neural Networks](https://openreview.net/forum?id=Oy9WeuZD51) |  |  |
 | 2022 | ICLR | [VOS: Learning What You Don't Know by Virtual Outlier Synthesis](https://openreview.net/forum?id=TW7d65uYu5M) | VOS | training |
-| 2022 | CVPR | [Deep Hybrid Models for Out-of-Distribution Detection](https://openaccess.thecvf.com/content/CVPR2022/html/Cao_Deep_Hybrid_Models_for_Out-of-Distribution_Detection_CVPR_2022_paper.html) |  |  |
 | 2022 | CVPR | [ViM: Out-of-Distribution With Virtual-Logit Matching](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_ViM_Out-of-Distribution_With_Virtual-Logit_Matching_CVPR_2022_paper.html) | VIM | post-hoc |
 | 2022 | CVPR | [PixMix: Dreamlike Pictures Comprehensively Improve Safety Measures](https://openaccess.thecvf.com/content/CVPR2022/html/Hendrycks_PixMix_Dreamlike_Pictures_Comprehensively_Improve_Safety_Measures_CVPR_2022_paper.html) | PixMix | data augmentation |
+| 2022 | CVPR | [Deep Hybrid Models for Out-of-Distribution Detection](https://openaccess.thecvf.com/content/CVPR2022/html/Cao_Deep_Hybrid_Models_for_Out-of-Distribution_Detection_CVPR_2022_paper.html) |  |  |
 | 2022 | ICML | [POEM: Out-of-Distribution Detection with Posterior Sampling](https://proceedings.mlr.press/v162/ming22a.html) |  |  |
+| 2022 | ICML | [Breaking Down Out-of-Distribution Detection: Many Methods Based on OOD Training Data Estimate a Combination of the Same Core Quantities](https://proceedings.mlr.press/v162/bitterwolf22a.html) |  |  |
 | 2022 | ICML | [Scaling out-of-distribution detection for real-world settings](https://proceedings.mlr.press/v162/hendrycks22a.html) | MLS, KLM | post-hoc |
 | 2022 | ICML | [Out-of-Distribution Detection with Deep Nearest Neighbors](https://proceedings.mlr.press/v162/sun22d.html) | KNN | post-hoc |
-| 2022 | ICML | [Breaking Down Out-of-Distribution Detection: Many Methods Based on OOD Training Data Estimate a Combination of the Same Core Quantities](https://proceedings.mlr.press/v162/bitterwolf22a.html) |  |  |
 | 2022 | ICML | [Mitigating Neural Network Overconfidence with Logit Normalization](https://proceedings.mlr.press/v162/wei22d.html) | LogitNorm | training |
+| 2022 | ECCV | [DICE: Leveraging Sparsification for Out-of-Distribution Detection](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4405_ECCV_2022_paper.php) | DICE | post-hoc |
 | 2022 | ECCV | [Out-of-Distribution Detection with Boundary Aware Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1414_ECCV_2022_paper.php) |  |  |
 | 2022 | ECCV | [Out-of-Distribution Detection with Semantic Mismatch under Masking](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2088_ECCV_2022_paper.php) |  |  |
-| 2022 | ECCV | [DICE: Leveraging Sparsification for Out-of-Distribution Detection](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4405_ECCV_2022_paper.php) | DICE | post-hoc |
 | 2022 | ECCV | [Data Invariants to Understand Unsupervised Out-of-Distribution Detection](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4951_ECCV_2022_paper.php) |  |  |
 | 2022 | ECCV | [Towards Accurate Open-Set Recognition via Background-Class Regularization](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7883_ECCV_2022_paper.php) |  |  |
 | 2022 | NeurIPS | [Out-of-Distribution Detection via Conditional Kernel Independence Model](https://openreview.net/pdf?id=rTTh1RIn6E) |  | |
@@ -104,11 +104,11 @@
 | 2022 | NeurIPS | [Delving into Out-of-Distribution Detection with Vision-Language Representations](https://openreview.net/forum?id=KnCS9390Va) |  |  |
 | 2022 | NeurIPS | [Out-of-Distribution Detection with An Adaptive Likelihood Ratio on Informative Hierarchical VAE](https://openreview.net/pdf?id=vMQ1V_z0TxU) |  |  |
 | 2023 | WACV | [Mixture Outlier Exposure: Towards Out-of-Distribution Detection in Fine-Grained Environments](https://openaccess.thecvf.com/content/WACV2023/html/Zhang_Mixture_Outlier_Exposure_Towards_Out-of-Distribution_Detection_in_Fine-Grained_Environments_WACV_2023_paper.html) | MixOE | training (w/ outliers) |
-| 2023 | ICLR | [Extremely Simple Activation Shaping for Out-of-Distribution Detection](https://openreview.net/forum?id=ndYXTEL6cZz) | ASH | post-hoc |
-| 2023 | ICLR | [The Tilted Variational Autoencoder: Improving Out-of-Distribution Detection](https://openreview.net/forum?id=YlGsTZODyjz) |  |  |
-| 2023 | ICLR | [Out-of-Distribution Detection based on In-Distribution Data Patterns Memorization with Modern Hopfield Energy](https://openreview.net/forum?id=KkazG4lgKL) | SHE | post-hoc |
-| 2023 | ICLR | [Out-of-distribution Detection with Implicit Outlier Transformation](https://openreview.net/forum?id=hdghx6wbGuD) |  | |
-| 2023 | ICLR | [How to Exploit Hyperspherical Embeddings for Out-of-Distribution Detection?](https://openreview.net/forum?id=aEFaE0W5pAd) | CIDER | training |
 | 2023 | ICLR | [Harnessing Out-Of-Distribution Examples via Augmenting Content and Style](https://openreview.net/forum?id=boNyg20-JDm) |  |  |
+| 2023 | ICLR | [The Tilted Variational Autoencoder: Improving Out-of-Distribution Detection](https://openreview.net/forum?id=YlGsTZODyjz) |  |  |
+| 2023 | ICLR | [Out-of-distribution Detection with Implicit Outlier Transformation](https://openreview.net/forum?id=hdghx6wbGuD) |  | |
+| 2023 | ICLR | [Extremely Simple Activation Shaping for Out-of-Distribution Detection](https://openreview.net/forum?id=ndYXTEL6cZz) | ASH | post-hoc |
+| 2023 | ICLR | [Out-of-Distribution Detection based on In-Distribution Data Patterns Memorization with Modern Hopfield Energy](https://openreview.net/forum?id=KkazG4lgKL) | SHE | post-hoc |
+| 2023 | ICLR | [How to Exploit Hyperspherical Embeddings for Out-of-Distribution Detection?](https://openreview.net/forum?id=aEFaE0W5pAd) | CIDER | training |
 | 2023 | ICLR | [Non-parametric Outlier Synthesis](https://openreview.net/forum?id=JHklpEZqduQ) | NPOS | training |
 | 2023 | CVPR | [GEN: Pushing the Limits of Softmax-Based Out-of-Distribution Detection](https://openaccess.thecvf.com/content/CVPR2023/papers/Liu_GEN_Pushing_the_Limits_of_Softmax-Based_Out-of-Distribution_Detection_CVPR_2023_paper.pdf) | GEN | post-hoc |
