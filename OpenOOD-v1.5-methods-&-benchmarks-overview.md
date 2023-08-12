@@ -1,3 +1,6 @@
+# OOD & OSR papers
+The methods that are available in OpenOOD v1.5 have the `Alias` and `Group` attribute, where `Alias` is the name of the method, and `Group` is the category the method falls into (e.g., post-hoc or training method).
+
 | Year | Venue | Title | Alias | Group |
 |:---: |:-----:|:----: |:----: |:--------------:|
 | 2016 | CVPR | [Towards open-set deep networks](https://openaccess.thecvf.com/content_cvpr_2016/papers/Bendale_Towards_Open_Set_CVPR_2016_paper.pdf) | OpenMax | post-hoc |
@@ -112,3 +115,5 @@
 | 2023 | ICLR | [How to Exploit Hyperspherical Embeddings for Out-of-Distribution Detection?](https://openreview.net/forum?id=aEFaE0W5pAd) | CIDER | training |
 | 2023 | ICLR | [Non-parametric Outlier Synthesis](https://openreview.net/forum?id=JHklpEZqduQ) | NPOS | training |
 | 2023 | CVPR | [GEN: Pushing the Limits of Softmax-Based Out-of-Distribution Detection](https://openaccess.thecvf.com/content/CVPR2023/papers/Liu_GEN_Pushing_the_Limits_of_Softmax-Based_Out-of-Distribution_Detection_CVPR_2023_paper.pdf) | GEN | post-hoc |
+
+# OOD benchmarks
