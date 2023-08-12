@@ -117,3 +117,17 @@ The methods that are available in OpenOOD v1.5 have the `Alias` and `Group` attr
 | 2023 | CVPR | [GEN: Pushing the Limits of Softmax-Based Out-of-Distribution Detection](https://openaccess.thecvf.com/content/CVPR2023/papers/Liu_GEN_Pushing_the_Limits_of_Softmax-Based_Out-of-Distribution_Detection_CVPR_2023_paper.pdf) | GEN | post-hoc |
 
 # OOD benchmarks
+## Overview
+
+| ID | near-OOD | far-OOD | Covariate-shifted ID | Outliers for training |
+|:---|:-----|:----|:----|:----|
+| CIFAR-10 | CIFAR-100, Tiny ImageNet-200 | MNIST, SVHN, Textures, Places365 | N/A | Tiny ImageNet-597 |
+| CIFAR-100 | CIFAR-10, Tiny ImageNet-200 | MNIST, SVHN, Textures, Places365 | N/A | Tiny ImageNet-597 |
+| ImageNet-200 | SSB-hard, NINCO | iNaturalist, Textures, OpenImage-O | ImageNet-200-C, ImageNet-200-R, ImageNet-200-V2 | ImageNet-800 |
+| ImageNet-1K | SSB-hard, NINCO | iNaturalist, Textures, OpenImage-O | ImageNet-C, ImageNet-R, ImageNet-V2 | N/A |
+
+## Breakdown
+CIFAR-10, CIFAR-100, Tiny ImageNet-200, MNIST, SVHN, Places365 are commonly-used datasets. We describe and provide links (of their origin) for other datasets.
+
+- Tiny ImageNet-597: This is the dataset we use as outliers for CIFAR experiments. Basically we filter out many categories from ImageNet-1K to avoid overlap with test OOD data, resulting in 597 categories left. Then we apply the same processing as `ImageNet -> Tiny ImageNet` to create this Tiny ImageNet-597. Please see our [paper](https://arxiv.org/abs/2306.09301) or [this post](https://github.com/Jingkang50/OpenOOD/wiki/OpenOOD-v1.5-change-log) for details. 
+- 
