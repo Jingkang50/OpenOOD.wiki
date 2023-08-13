@@ -30,6 +30,7 @@ This pape goes through every update that we made from OpenOOD `v1.0` to `v1.5`.
     * [SHE](https://openreview.net/forum?id=KkazG4lgKL) (ICLR'23)
     * [CIDER](https://openreview.net/forum?id=aEFaE0W5pAd) (ICLR'23)
     * [NPOS](https://openreview.net/forum?id=JHklpEZqduQ) (ICLR'23)
+    * [GEN](https://openaccess.thecvf.com/content/CVPR2023/papers/Liu_GEN_Pushing_the_Limits_of_Softmax-Based_Out-of-Distribution_Detection_CVPR_2023_paper.pdf) (CVPR'23)
 
 * **Fixed bugs and improved efficiency for several methods**
     * The OOD evaluator's automatic hyperparameter search pipeline was wrong (see [#156](../../issues/156))
